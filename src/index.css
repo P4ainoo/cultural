@@ -1,0 +1,255 @@
+@import "tailwindcss";
+
+:root {
+  --bg-abyss: #101010;
+  --bg-plinth: #151515;
+  --bg-specimen: #1C1A17;
+  --surface-elevated: #201F1F;
+  --gold-antique: #C6A15B;
+  --gold-bright: #E9C178;
+  --terracotta: #A75E42;
+  --terracotta-soft: #FFB59A;
+  --stone-beige: #C9BBA5;
+  --ivory-warm: #F5EBDD;
+  --outline-gold: rgba(198, 161, 91, 0.2);
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-abyss);
+  color: var(--ivory-warm);
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+}
+
+.font-display {
+  font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+}
+
+.font-sans {
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Architectural 45-degree top-right battlement chamfer */
+.chamfer-tr {
+  clip-path: polygon(0 0, calc(100% - 14px) 0, 100% 14px, 100% 100%, 0 100%);
+}
+
+/* Museum specimen shadow with soft amber rim glow */
+.specimen-elevation {
+  box-shadow:
+    0 16px 40px -8px rgba(0, 0, 0, 0.78),
+    0 0 24px 0 rgba(198, 161, 91, 0.08);
+}
+
+/* Directional gallery spotlight vignette */
+.spotlight-vignette {
+  background: radial-gradient(
+    circle at 50% 0%,
+    rgba(198, 161, 91, 0.09) 0%,
+    transparent 68%
+  );
+}
+
+/* Subtle sepia / warm cinema documentary film grade */
+.documentary-grade {
+  filter: contrast(1.05) saturate(0.9) sepia(0.08);
+}
+
+/* Documentary multi-axis camera choreography (tuned for 5s-10s shots) */
+@keyframes camPushIn {
+  0% {
+    transform: scale(1.0) translate3d(0, 0, 0);
+  }
+  100% {
+    transform: scale(1.11) translate3d(-0.8%, -0.6%, 0);
+  }
+}
+
+@keyframes camPullBack {
+  0% {
+    transform: scale(1.12) translate3d(0.8%, -0.6%, 0);
+  }
+  100% {
+    transform: scale(1.0) translate3d(0, 0, 0);
+  }
+}
+
+@keyframes camPanRight {
+  0% {
+    transform: scale(1.1) translate3d(-2.6%, -0.4%, 0);
+  }
+  100% {
+    transform: scale(1.1) translate3d(2.4%, 0.4%, 0);
+  }
+}
+
+@keyframes camPanLeft {
+  0% {
+    transform: scale(1.1) translate3d(2.4%, -0.4%, 0);
+  }
+  100% {
+    transform: scale(1.1) translate3d(-2.6%, 0.4%, 0);
+  }
+}
+
+@keyframes camDriftDiagonal {
+  0% {
+    transform: scale(1.11) translate3d(-1.8%, 1.6%, 0);
+  }
+  100% {
+    transform: scale(1.13) translate3d(1.6%, -1.4%, 0);
+  }
+}
+
+@keyframes camTiltUp {
+  0% {
+    transform: scale(1.12) translate3d(0, 2.6%, 0);
+  }
+  100% {
+    transform: scale(1.1) translate3d(0, -2.0%, 0);
+  }
+}
+
+@keyframes camRackFocus {
+  0% {
+    transform: scale(1.05) translate3d(0.4%, 0.4%, 0);
+    filter: contrast(1.05) saturate(0.9) sepia(0.08) blur(1.6px);
+  }
+  16% {
+    filter: contrast(1.05) saturate(0.9) sepia(0.08) blur(0px);
+  }
+  100% {
+    transform: scale(1.12) translate3d(-0.6%, -0.4%, 0);
+    filter: contrast(1.05) saturate(0.9) sepia(0.08) blur(0px);
+  }
+}
+
+@keyframes sceneDissolveIn {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+.scene-dissolve-in {
+  animation: sceneDissolveIn 950ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.kb-zoom-in,
+.cam-push-in {
+  animation: camPushIn 9.5s ease-out forwards;
+  will-change: transform;
+}
+
+.kb-zoom-out,
+.cam-pull-back {
+  animation: camPullBack 9.5s ease-out forwards;
+  will-change: transform;
+}
+
+.kb-pan-right,
+.cam-pan-right {
+  animation: camPanRight 9.5s ease-in-out forwards;
+  will-change: transform;
+}
+
+.kb-pan-left,
+.cam-pan-left {
+  animation: camPanLeft 9.5s ease-in-out forwards;
+  will-change: transform;
+}
+
+.cam-drift-diagonal {
+  animation: camDriftDiagonal 9.5s ease-in-out forwards;
+  will-change: transform;
+}
+
+.cam-tilt-up {
+  animation: camTiltUp 9.5s ease-out forwards;
+  will-change: transform;
+}
+
+.cam-rack-focus {
+  animation: camRackFocus 9.5s ease-out forwards;
+  will-change: transform, filter;
+}
+
+.kb-paused {
+  animation-play-state: paused !important;
+}
+
+/* 3-bar active audio waveform animation */
+@keyframes waveBar {
+  0%, 100% {
+    transform: scaleY(0.35);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.audio-wave-bar {
+  transform-origin: bottom;
+  animation: waveBar 0.9s ease-in-out infinite;
+}
+
+.audio-wave-bar:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.audio-wave-bar:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .audio-wave-bar {
+    animation: none;
+    transform: scaleY(0.7);
+  }
+  .kb-zoom-in,
+  .kb-zoom-out,
+  .kb-pan-right,
+  .kb-pan-left,
+  .cam-push-in,
+  .cam-pull-back,
+  .cam-pan-right,
+  .cam-pan-left,
+  .cam-drift-diagonal,
+  .cam-tilt-up,
+  .cam-rack-focus,
+  .scene-dissolve-in {
+    animation: none;
+  }
+}
+
+/* Custom museum scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #101010;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(198, 161, 91, 0.28);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(198, 161, 91, 0.5);
+}

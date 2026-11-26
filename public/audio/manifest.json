@@ -1,0 +1,161 @@
+{
+  "chapter-01": {
+    "audioUrl": "/audio/chapter-01.mp3",
+    "durationSec": 32.52,
+    "boundaries": [
+      {
+        "offsetSec": 0.1,
+        "durationSec": 13.172,
+        "text": "En la provincia de Córdoba, entre las montañas de las Sierras Subbéticas, se encuentra Zuheros, un pequeño municipio que conserva una de las imágenes más representativas de los pueblos tradicionales andaluces."
+      },
+      {
+        "offsetSec": 13.272,
+        "durationSec": 10.278,
+        "text": "Sus casas blancas, sus calles estrechas y su ubicación sobre un paisaje montañoso crean una imagen que llama la atención desde el primer momento."
+      },
+      {
+        "offsetSec": 23.55,
+        "durationSec": 8.958,
+        "text": "Sin embargo, detrás de su belleza hay algo mucho más importante: una historia que todavía puede descubrirse recorriendo sus calles."
+      }
+    ]
+  },
+  "chapter-02": {
+    "audioUrl": "/audio/chapter-02.mp3",
+    "durationSec": 47.04,
+    "boundaries": [
+      {
+        "offsetSec": 0.1,
+        "durationSec": 6.003,
+        "text": "El desarrollo histórico de Zuheros está relacionado con el periodo de dominación musulmana."
+      },
+      {
+        "offsetSec": 6.053,
+        "durationSec": 17.233,
+        "text": "Su origen se vincula a una antigua fortaleza situada en una posición estratégica, desde la que se podía controlar el territorio y una importante vía de comunicación entre Córdoba y el Reino de Granada. Uno de los principales testimonios de este pasado es el Castillo-Palacio de Zuheros."
+      },
+      {
+        "offsetSec": 23.286,
+        "durationSec": 6.822,
+        "text": "Su estructura conserva elementos defensivos de origen árabe, entre ellos una torre del siglo XII."
+      },
+      {
+        "offsetSec": 30.108,
+        "durationSec": 8.958,
+        "text": "Posteriormente, durante el siglo XVI, el edificio experimentó transformaciones que dieron lugar a su carácter renacentista."
+      }
+    ]
+  },
+  "chapter-03": {
+    "audioUrl": "/audio/chapter-03.mp3",
+    "durationSec": 56.904,
+    "boundaries": [
+      {
+        "offsetSec": 0.1,
+        "durationSec": 4.017,
+        "text": "El patrimonio de Zuheros no se limita a su castillo."
+      },
+      {
+        "offsetSec": 4.067,
+        "durationSec": 7.028,
+        "text": "El conjunto histórico está formado por diferentes espacios urbanos que muestran cómo fue creciendo el pueblo."
+      },
+      {
+        "offsetSec": 11.094,
+        "durationSec": 12.525,
+        "text": "Su núcleo más antiguo conserva un trazado irregular de origen islámico, mientras que otras zonas reflejan ampliaciones posteriores, especialmente las desarrolladas durante el siglo XVIII."
+      },
+      {
+        "offsetSec": 23.619,
+        "durationSec": 4.656,
+        "text": "La arquitectura tradicional también tiene un papel fundamental."
+      },
+      {
+        "offsetSec": 28.275,
+        "durationSec": 11.569,
+        "text": "Muchas viviendas presentan fachadas sencillas, construidas con materiales como la piedra y el ladrillo, patios interiores y una distribución adaptada a las características del terreno."
+      },
+      {
+        "offsetSec": 39.844,
+        "durationSec": 8.597,
+        "text": "También destaca la Iglesia de Nuestra Señora de los Remedios, construida a finales del siglo XVII y modificada posteriormente."
+      },
+      {
+        "offsetSec": 48.442,
+        "durationSec": 8.417,
+        "text": "Todos estos elementos permiten comprender cómo la población adaptó sus construcciones y su forma de vida al entorno natural."
+      }
+    ]
+  },
+  "chapter-04": {
+    "audioUrl": "/audio/chapter-04.mp3",
+    "durationSec": 46.08,
+    "boundaries": [
+      {
+        "offsetSec": 0.1,
+        "durationSec": 15.856,
+        "text": "El valor de Zuheros fue reconocido oficialmente en 2003, cuando la Junta de Andalucía lo declaró Bien de Interés Cultural, con la categoría de Conjunto Histórico, mediante el Decreto 190/2003, de 24 de junio."
+      },
+      {
+        "offsetSec": 15.956,
+        "durationSec": 10.956,
+        "text": "Esta declaración reconoce especialmente la conservación de su estructura urbana tradicional y la armonía entre sus construcciones y el paisaje de las Sierras Subbéticas."
+      },
+      {
+        "offsetSec": 26.911,
+        "durationSec": 11.514,
+        "text": "La protección no se centra únicamente en edificios individuales, sino también en las calles, las viviendas, los espacios públicos y la relación entre todos estos elementos."
+      }
+    ]
+  },
+  "chapter-05": {
+    "audioUrl": "/audio/chapter-05.mp3",
+    "durationSec": 53.784,
+    "boundaries": [
+      {
+        "offsetSec": 0.1,
+        "durationSec": 6.767,
+        "text": "En la actualidad, Zuheros continúa siendo un lugar donde el patrimonio forma parte de la vida cotidiana."
+      },
+      {
+        "offsetSec": 6.817,
+        "durationSec": 13.306,
+        "text": "Sus calles permiten conocer la arquitectura tradicional, descubrir sus edificios históricos y observar cómo el municipio ha mantenido su carácter a pesar de los cambios ocurridos a lo largo de los siglos."
+      },
+      {
+        "offsetSec": 20.122,
+        "durationSec": 4.167,
+        "text": "Visitarlo es mucho más que contemplar un pueblo bonito."
+      },
+      {
+        "offsetSec": 24.289,
+        "durationSec": 13.236,
+        "text": "Es caminar por espacios que conservan las huellas de diferentes épocas, comprender la relación entre las personas y su territorio y valorar la importancia de proteger los lugares que forman parte de nuestra historia."
+      },
+      {
+        "offsetSec": 37.525,
+        "durationSec": 9.153,
+        "text": "Os invitamos a conocer Zuheros, recorrer sus calles y descubrir personalmente por qué este conjunto histórico merece ser conservado."
+      },
+      {
+        "offsetSec": 46.678,
+        "durationSec": 7.056,
+        "text": "Porque cada rincón tiene algo que contar y cada generación tiene la responsabilidad de mantener viva esa historia."
+      }
+    ]
+  },
+  "final-message": {
+    "audioUrl": "/audio/final-message.mp3",
+    "durationSec": 5.232,
+    "boundaries": [
+      {
+        "offsetSec": 0.1,
+        "durationSec": 5.156,
+        "text": "El tiempo transforma los lugares, pero la memoria los mantiene vivos."
+      }
+    ],
+    "sentences": [
+      "El tiempo transforma los lugares, pero la memoria los mantiene vivos."
+    ]
+  }
+}

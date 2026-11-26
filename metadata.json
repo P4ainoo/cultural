@@ -1,0 +1,6 @@
+{
+  "name": "Zuheros — La Llave del Tiempo",
+  "description": "Cinematic digital museum and historical documentary exhibition celebrating the fortified mountain village of Zuheros in Córdoba, Spain.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

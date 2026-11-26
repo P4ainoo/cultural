@@ -1,0 +1,249 @@
+---
+name: Zuheros — La Llave del Tiempo
+colors:
+  surface: '#131313'
+  surface-dim: '#131313'
+  surface-bright: '#393939'
+  surface-container-lowest: '#0e0e0e'
+  surface-container-low: '#1c1b1b'
+  surface-container: '#201f1f'
+  surface-container-high: '#2a2a2a'
+  surface-container-highest: '#353534'
+  on-surface: '#e5e2e1'
+  on-surface-variant: '#d1c5b4'
+  inverse-surface: '#e5e2e1'
+  inverse-on-surface: '#313030'
+  outline: '#9a8f80'
+  outline-variant: '#4e4639'
+  surface-tint: '#e9c178'
+  primary: '#e9c178'
+  on-primary: '#412d00'
+  primary-container: '#c6a15b'
+  on-primary-container: '#4f3800'
+  inverse-primary: '#775a1a'
+  secondary: '#ffb59a'
+  on-secondary: '#561f08'
+  secondary-container: '#73351c'
+  on-secondary-container: '#f79f7f'
+  tertiary: '#d3c5ae'
+  on-tertiary: '#382f20'
+  tertiary-container: '#b2a590'
+  on-tertiary-container: '#443b2a'
+  error: '#ffb4ab'
+  on-error: '#690005'
+  error-container: '#93000a'
+  on-error-container: '#ffdad6'
+  primary-fixed: '#ffdea5'
+  primary-fixed-dim: '#e9c178'
+  on-primary-fixed: '#271900'
+  on-primary-fixed-variant: '#5d4202'
+  secondary-fixed: '#ffdbcf'
+  secondary-fixed-dim: '#ffb59a'
+  on-secondary-fixed: '#380d00'
+  on-secondary-fixed-variant: '#73351c'
+  tertiary-fixed: '#f0e1c9'
+  tertiary-fixed-dim: '#d3c5ae'
+  on-tertiary-fixed: '#221b0c'
+  on-tertiary-fixed-variant: '#4f4635'
+  background: '#131313'
+  on-background: '#e5e2e1'
+  surface-variant: '#353534'
+typography:
+  display-hero:
+    fontFamily: Playfair Display
+    fontSize: 56px
+    fontWeight: '600'
+    lineHeight: 64px
+    letterSpacing: -0.02em
+  display-hero-mobile:
+    fontFamily: Playfair Display
+    fontSize: 36px
+    fontWeight: '600'
+    lineHeight: 44px
+    letterSpacing: -0.01em
+  headline-xl:
+    fontFamily: Playfair Display
+    fontSize: 40px
+    fontWeight: '500'
+    lineHeight: 48px
+    letterSpacing: -0.01em
+  headline-xl-mobile:
+    fontFamily: Playfair Display
+    fontSize: 28px
+    fontWeight: '500'
+    lineHeight: 36px
+    letterSpacing: 0em
+  headline-lg:
+    fontFamily: Playfair Display
+    fontSize: 30px
+    fontWeight: '500'
+    lineHeight: 38px
+  headline-sm:
+    fontFamily: Playfair Display
+    fontSize: 22px
+    fontWeight: '400'
+    lineHeight: 30px
+  subheading:
+    fontFamily: Plus Jakarta Sans
+    fontSize: 16px
+    fontWeight: '600'
+    lineHeight: 24px
+    letterSpacing: 0.08em
+  body-lg:
+    fontFamily: Plus Jakarta Sans
+    fontSize: 18px
+    fontWeight: '400'
+    lineHeight: 28px
+  body-md:
+    fontFamily: Plus Jakarta Sans
+    fontSize: 15px
+    fontWeight: '400'
+    lineHeight: 24px
+  body-sm:
+    fontFamily: Plus Jakarta Sans
+    fontSize: 13px
+    fontWeight: '400'
+    lineHeight: 20px
+  caption:
+    fontFamily: Plus Jakarta Sans
+    fontSize: 11px
+    fontWeight: '500'
+    lineHeight: 16px
+    letterSpacing: 0.12em
+  label-gold:
+    fontFamily: Plus Jakarta Sans
+    fontSize: 12px
+    fontWeight: '700'
+    lineHeight: 16px
+    letterSpacing: 0.14em
+rounded:
+  sm: 0.125rem
+  DEFAULT: 0.25rem
+  md: 0.375rem
+  lg: 0.5rem
+  xl: 0.75rem
+  full: 9999px
+spacing:
+  gutter: 1.5rem
+  gutter-mobile: 1rem
+  margin: 3rem
+  margin-mobile: 1.25rem
+  space-xs: 0.25rem
+  space-sm: 0.5rem
+  space-md: 1rem
+  space-lg: 1.5rem
+  space-xl: 2.5rem
+  space-2xl: 4rem
+---
+
+## Brand & Style
+
+This design system establishes a cinematic, documentary-grade visual narrative for a digital museum and historical experience celebrating the fortified mountain village of Zuheros (Córdoba, Spain). The design language synthesizes historical gravitas with high-end streaming exhibition aesthetics—translating limestone cliffs, Moorish castle architecture, and olive-draped Andalusian sierras into a tactile, prestige interactive experience.
+
+### Brand Personality & Core Atmosphere
+- **Cinematic Authority:** Moody, letterboxed compositions, deliberate pacing, and deep theatrical staging evoke prestige historical streaming productions and curatorial archives.
+- **Architectural Immersion:** References to jagged Subbética limestone, Moorish masonry, and ancient olive oil heritage ground digital surfaces in physical Andalusian terrain.
+- **Museum-Grade Reverence:** UI elements behave like museum placards, documentary title cards, and exhibition chronometers rather than standard software widgets.
+- **Mystique & Discovery:** Subtle particulate atmospheres, soft gold highlights, and the motif of the historic key (*La Llave*) unlock sequential eras: prehistoric caves, Caliphate outposts, and medieval señoríos.
+
+### Design Movement
+**Cinematic Realism blended with Curatorial Minimalism:**
+- Deep obsidian and charcoal backdrops evoke darkened screening rooms and climate-controlled vault archives.
+- High-contrast, editorial serif headers deliver historical grandeur without visual clutter.
+- Low-contrast, hairline borders (#C6A15B at 15–25% alpha) define architectural frames and precision timeline markers.
+- Restrained gold accents function strictly as focal illumination—mimicking spotlighting on bronze relics and gilded codices.
+
+## Colors
+
+The palette draws directly from the Subbética mountain range at dusk, Moorish stone defenses, and Andalusian terracotta tile craft.
+
+### Palette Architecture
+- **Primary — Antique Gold (`#C6A15B`):** Denotes cultural artifacts, key timeline milestones, interactive affordances, and focused states. Used with precision to mimic gold leaf and directional museum spotlights.
+- **Secondary — Terracotta (`#A75E42`):** Evokes ancient roof tiles, kiln-fired pottery, and raw Subbética earth. Applied to badge accents, historical era transitions, and media status indicators.
+- **Tertiary — Stone Beige (`#C9BBA5`):** Represents eroded limestone crags, parchment scrolls, and aged mortar. Serves as secondary copy, caption typography, and inactive architectural rules.
+- **Neutral — Midnight Charcoal (`#151515`) & Deep Black (`#101010`):** Creates theatrical contrast. `#101010` anchors full-bleed canvas backgrounds and modal letterboxes; `#151515` provides the baseline for exhibition panels, cards, and navigation surfaces.
+- **Highlight / Content — Warm Ivory (`#F5EBDD`):** Replaces harsh standard whites for primary titles, historical transcripts, and hero metrics, retaining warmth and organic age.
+
+### Color Application Rules
+- **Dark Mode Native:** The canvas operates strictly in dark mode. White surfaces are forbidden; tonal depth is achieved by layering `#101010` (void), `#151515` (canvas), and `#1E1E1E` (elevated exhibit plinth).
+- **Gold Discipline:** Never flood backgrounds with Antique Gold. Gold is preserved for typographic accents, delicate 1px framing, active timeline cursors, and glowing particle highlights.
+- **Text Contrast:** Primary editorial copy uses Warm Ivory (`#F5EBDD`) at 100% opacity. Supporting metadata, documentary credits, and timestamps rely on Stone Beige (`#C9BBA5`) at 70–85% opacity.
+
+## Typography
+
+The typographic hierarchy establishes tension between classical historical reverence and clean contemporary documentation.
+
+### Font Roles
+- **Editorial Display (`Playfair Display`):** Reserved for episode headers, historical era titles, documentary quotes, and artifact designations. The high-contrast serif structure channels royal decrees, architectural engravings, and prestige cinema title sequences.
+- **Precision Interface & Narrative Body (`Plus Jakarta Sans`):** Delivers effortless legibility across archival transcripts, interactive timeline scales, and contextual curatorial cards. Its geometric purity keeps the UI modern and unobtrusive.
+
+### Typographic Directives
+- **All-Caps Tracking:** Subheadings, captions, and era labels (`label-gold`, `caption`) must be rendered in uppercase with generous tracking (`0.08em` to `0.14em`) to simulate archaeological cataloguing and exhibition titling.
+- **Narrative Lead Paragraphs:** Historical introductions use `body-lg` in Warm Ivory with relaxed line spacing (`1.75`), prioritizing long-form readability against dark textured backdrops.
+- **Editorial Numerals:** When rendering historical years (e.g., "1240 D.C."), utilize `Playfair Display` with standard tabular or lining figures for documentary impact.
+
+## Layout & Spacing
+
+The layout model takes inspiration from widescreen documentary cinematography (2.39:1 aspect ratio viewports, cinematic pillarboxes, and calibrated modular exhibition grids).
+
+### Grid Structure
+- **Desktop (1200px+):** 12-column fluid grid with `3rem` margins and `1.5rem` gutters. Content containers cap at a max-width of `1440px` to maintain cinematic focal lock.
+- **Tablet (768px – 1199px):** 8-column fluid grid with `2rem` margins and `1.25rem` gutters.
+- **Mobile (< 768px):** 4-column fluid grid with `1.25rem` margins and `1rem` gutters. Vertical rhythm shifts to stacked narrative cards.
+
+### Cinematic Staging & Safe Margins
+- **Letterbox Frames:** Major visual chapters and full-screen artifacts employ a persistent `margin` boundary, ensuring media never bleeds haphazardly to raw viewport edges unless running in dedicated ambient video backdrops.
+- **Timeline Rails:** Bottom horizontal or right-hand vertical chronometer rails remain pinned with fixed `space-md` offsets from canvas borders, floating above narrative layers.
+- **Component Padding Rhythm:** Strict application of `space-md` (`1rem`) internally for compact cards and `space-xl` (`2.5rem`) for comprehensive chapter dossiers.
+
+## Elevation & Depth
+
+Depth is established through physical stagecraft metaphors: shadow vaults, back-lit masonry walls, and subtle atmospheric dust suspended in amber light.
+
+### Depth Hierarchy
+1. **The Abyss (Base Canvas / `#101010`):** The foundational substrate. Houses deep vignette gradients and canvas-level WebGL gold particle streams.
+2. **Plinth Level (Exhibition Modules / `#151515`):** Cards, timeline tracks, and side-drawers sit directly on the floor with crisp, low-contrast ghost borders (`rgba(198, 161, 91, 0.15)`).
+3. **Floating Specimen (Modals, Overlays, Artifact Inspect / `#1C1A17`):** Elevated narrative elements and magnified archaeological pieces rise via subtle amber-tinted ambient shadows:
+   - `box-shadow: 0 16px 40px -8px rgba(0, 0, 0, 0.75), 0 0 24px 0 rgba(198, 161, 91, 0.08);`
+4. **Cinematic Hud & Scrims (Sticky HUD, Audio Controls, Zoom HUD):** Semi-translucent dark charcoal with backdrop blur:
+   - `background: rgba(21, 21, 21, 0.78); backdrop-filter: blur(16px); border-bottom: 1px solid rgba(198, 161, 91, 0.2);`
+
+### Surface Lighting
+- **Spotlight Vignettes:** Hero cards feature radial gradient overlays anchored at the top-center (`radial-gradient(circle at 50% 0%, rgba(198, 161, 91, 0.07) 0%, transparent 70%)`) replicating directional gallery lamps highlighting masonry.
+
+## Shapes
+
+The shape system honors the chiselled stone edges of Zuheros Castle and raw limestone outcrops. Curves are restrained, deliberate, and architectural.
+
+### Geometric Language
+- **Soft Geometry (`roundedness: 1`):** Base components use `0.25rem` (4px) corner radii. This softens digital harshness while retaining the sturdy impression of quarried ashlar masonry blocks.
+- **Container Radii:** Elevated exhibition cards and museum placards scale up to `0.5rem` (8px). Rounded pill shapes are strictly prohibited except for micro-indicators (timeline scrubber head, audio playheads).
+- **Architectural Chamfers & Cutouts:** Primary feature cards may utilize 45-degree corner notches (4px chamfer) on top-right edges as an homage to fortress battlements and ancient key notches.
+
+## Components
+
+### Buttons & Key Triggers
+- **Primary ("Unlock Era" / Call to Action):** Solid Antique Gold (`#C6A15B`) background, dark midnight text (`#101010`), `Plus Jakarta Sans` semi-bold uppercase with `0.1em` letter spacing. Subtle hover glow: `box-shadow: 0 0 16px rgba(198, 161, 91, 0.4)`.
+- **Secondary (Documentary Action):** Transparent background, 1px perimeter border in Antique Gold (`#C6A15B`), text in Warm Ivory (`#F5EBDD`). Hover introduces an inner tint of Terracotta (`rgba(167, 94, 66, 0.15)`).
+- **Symbolic Key Trigger:** Circular or chamfered square icon button framing an antique key icon in gold hairline stroke, triggering historical chronologies or hidden archival audio.
+
+### Documentary Timeline Controls
+- **Chronological Scrubber:** A continuous horizontal axis in Stone Beige at 25% opacity (`rgba(201, 187, 165, 0.25)`). Key century nodes (e.g., Cueva de los Murciélagos, 850 D.C. Moorish Fortification, 1240 D.C. Reconquista) appear as diamond-shaped indicators.
+- **Active Scrubber Head:** A glowing gold reticle with timestamp readout styled in `label-gold`.
+
+### Exhibition Cards & Archival Modules
+- **Container:** Dark Midnight (`#151515`) surface, 1px border in `rgba(198, 161, 91, 0.18)`.
+- **Imagery:** High-contrast, desaturated documentary imagery with warm sepia undertones. On card hover, a subtle CSS grain or gold particle veil shifts into focus.
+- **Header Structure:** Small-caps era kicker (`caption`) in Antique Gold, followed by an editorial serif title (`headline-sm`) in Warm Ivory.
+
+### Badges & Category Chips
+- **Archival Chips:** Rectilinear (`rounded: 4px`), matte black fill, hairline border in Terracotta (`#A75E42`) or Stone Beige (`#C9BBA5`). Text rendered in uppercase tracking (`11px`, bold).
+- **Audio / Narration Badge:** Terracotta background (`#A75E42`), ivory typography, paired with an animated 3-bar audio wave indicator for voiceover playback.
+
+### Inputs & Curatorial Search
+- **Search & Filter Fields:** Framed by 1px bottom-line borders in Stone Beige (`#C9BBA5`), transparent background, typing text in Warm Ivory (`#F5EBDD`). Placeholder in Stone Beige at 40% opacity.
+- **Focus State:** Bottom border illuminates in solid Antique Gold with a soft 2px ambient blur.
+
+### Specialized Exhibition Components
+- **Architectural Elevation Dial:** Circular compass/elevation widget tracking Zuheros altitude (656m) and coordinates with fine gold radial ticks and serif degree markings.
+- **Audio Transcript Drawer:** Letterbox bottom sheet featuring bilingual historical commentary (Spanish / English) formatted with high-legibility sans-serif copy against high-blur glass surfaces.
